@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>com_seidlstellen</name>
+    <description>SEIDL Joomla 6 Update</description>
+    <element>com_seidlstellen</element>
+    <type>component</type>
+    <version>6.0.0</version>
+    <client>administrator</client>
+    <downloads>
+      <downloadurl type="full" format="zip">https://raw.githubusercontent.com/seidlmarketing/joomla-erweiterungen/main/Komponenten/com_seidlstellen-6.0.0.zip</downloadurl>
+    </downloads>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <targetplatform name="joomla" version="6\.[0-9]+" />
+    <php_minimum>8.3</php_minimum>
+    <sha256>38640f3e865277378fa6c6d9d53012e0dd864e100e34b7b609bfb44c5365584b</sha256>
+  </update>
+</updates>

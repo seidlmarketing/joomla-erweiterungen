@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>com_seidlbranchenbuch</name>
+    <description>SEIDL Joomla 6 Update</description>
+    <element>com_seidlbranchenbuch</element>
+    <type>component</type>
+    <version>6.0.0</version>
+    <client>administrator</client>
+    <downloads>
+      <downloadurl type="full" format="zip">https://raw.githubusercontent.com/seidlmarketing/joomla-erweiterungen/main/Komponenten/com_seidlbranchenbuch-6.0.0.zip</downloadurl>
+    </downloads>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <targetplatform name="joomla" version="6\.[0-9]+" />
+    <php_minimum>8.3</php_minimum>
+    <sha256>e6aae374cc435ecc2d89894f0bcb5fe395e6288e1ffdc08f6da1ab789598aa19</sha256>
+  </update>
+</updates>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>SEIDL | www.seidl.marketing /// Immobilien</name>
+    <description>SEIDL Joomla 6 Update</description>
+    <element>mod_seidl_immobilien</element>
+    <type>module</type>
+    <version>6.0.0</version>
+    <client>site</client>
+    <downloads>
+      <downloadurl type="full" format="zip">https://raw.githubusercontent.com/seidlmarketing/joomla-erweiterungen/main/Module/mod_seidl_immobilien-6.0.0.zip</downloadurl>
+    </downloads>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <targetplatform name="joomla" version="6\.[0-9]+" />
+    <php_minimum>8.3</php_minimum>
+    <sha256>3ed6afc4934773a5218f8688c988bebb68e93c29b21a034c16e7fac6fd88a332</sha256>
+  </update>
+</updates>

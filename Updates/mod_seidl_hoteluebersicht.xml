@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>SEIDL | www.seidl.marketing /// Hotel Übersicht</name>
+    <description>SEIDL Joomla 6 Update</description>
+    <element>mod_seidl_hoteluebersicht</element>
+    <type>module</type>
+    <version>6.0.0</version>
+    <client>site</client>
+    <downloads>
+      <downloadurl type="full" format="zip">https://raw.githubusercontent.com/seidlmarketing/joomla-erweiterungen/main/Module/mod_seidl_hoteluebersicht-6.0.0.zip</downloadurl>
+    </downloads>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <targetplatform name="joomla" version="6\.[0-9]+" />
+    <php_minimum>8.3</php_minimum>
+    <sha256>106dee6b9a5da5d19ef1b45947a181e78fc9495418a16d9bccdaaea09d6e6507</sha256>
+  </update>
+</updates>

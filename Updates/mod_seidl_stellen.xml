@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>SEIDL | www.seidl.marketing /// Stellen</name>
+    <description>SEIDL Joomla 6 Update</description>
+    <element>mod_seidl_stellen</element>
+    <type>module</type>
+    <version>6.0.0</version>
+    <client>site</client>
+    <downloads>
+      <downloadurl type="full" format="zip">https://raw.githubusercontent.com/seidlmarketing/joomla-erweiterungen/main/Module/mod_seidl_stellen-6.0.0.zip</downloadurl>
+    </downloads>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <targetplatform name="joomla" version="6\.[0-9]+" />
+    <php_minimum>8.3</php_minimum>
+    <sha256>c37864af1b1788921595ad963cd41151167493649f46686a4f3e795bbeead381</sha256>
+  </update>
+</updates>
